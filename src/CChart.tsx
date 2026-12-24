@@ -152,7 +152,7 @@ export const CChart = forwardRef<ChartJS | undefined, CChartProps>(
           unknown
         >
       | undefined
-    >()
+    >(undefined)
 
     const computedData = useMemo(() => {
       if (typeof data === 'function') {
