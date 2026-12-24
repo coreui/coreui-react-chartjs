@@ -65,6 +65,7 @@
     "react-dom": "^18.3.1",
     "rollup": "^4.29.1",
     "ts-jest": "^29.2.5",
+    "tslib": "^2.9.1",
     "typescript": "^5.7.2"
   },
   "peerDependencies": {
